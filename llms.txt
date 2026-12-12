@@ -1,0 +1,18 @@
+# UnlimitedBD Router Config Collector
+
+> Produce a deliberately minimized RouterOS configuration inventory from fixed REST resource endpoints and omit names, addresses, comments and credentials.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Interface, route and filter-rule resource arrays, or explicit trusted router HTTPS origin.
+
+Outputs: Aggregate configuration counts by safe known categories and flags only.
+
+Limits: No configuration export or secrets; raw responses are not written. Does not validate firewall correctness or alter router settings. Live API requires read-only RouterOS credentials and TLS.

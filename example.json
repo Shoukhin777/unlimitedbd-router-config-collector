@@ -1,0 +1,27 @@
+{
+  "interfaces": [
+    {
+      "type": "ether",
+      "disabled": "false",
+      "name": "demo"
+    }
+  ],
+  "routes": [
+    {
+      "active": "true",
+      "dst-address": "192.0.2.0/24"
+    }
+  ],
+  "filter": [
+    {
+      "chain": "forward",
+      "action": "accept",
+      "comment": "synthetic"
+    },
+    {
+      "chain": "input",
+      "action": "drop",
+      "disabled": "true"
+    }
+  ]
+}
